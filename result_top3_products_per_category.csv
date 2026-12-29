@@ -1,0 +1,13 @@
+category,rnk,product_id,margin
+Electronics,1,14,97007.0
+Electronics,2,28,30816.0
+Electronics,3,63,26754.0
+Office,1,112,187668.0
+Office,2,21,127175.0
+Office,3,16,28586.0
+Safety,1,33,91494.0
+Safety,2,68,24522.0
+Safety,3,40,23466.0
+Tools,1,22,49447.0
+Tools,2,96,19637.0
+Tools,3,11,17838.0

@@ -1,0 +1,4 @@
+issue,rows
+non_positive_quantity,160
+missing_delivery_date,120
+delivered_before_ordered,0
